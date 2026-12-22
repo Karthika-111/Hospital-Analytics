@@ -31,3 +31,6 @@ Hospital data analysis using MySQL and Power BI to track patients, doctors, depa
 ## Files
 - `Hospital_Database_Setup.sql` - Data cleaning and table relationships
 - `Hospital_Analysis.sql` - Analysis queries
+
+## Dashboard
+![Hospital Dashboard](Hospital_Dashboard.png)
