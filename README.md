@@ -2,10 +2,7 @@
 Hospital data analysis using MySQL and Power BI to track patients, doctors, departments, appointments, admissions, and billing.
 
 ## Tools Used
-- MySQL
-- Power BI
-- DAX
-- Microsoft Excel
+ Microsoft Excel, Python, Pandas, MySQL, SQL, Matplotlib, Power BI, DAX
 
 ## Database Tables
 - Patients
