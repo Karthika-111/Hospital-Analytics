@@ -19,7 +19,7 @@ Hospital data analysis using MySQL and Power BI to track patients, doctors, depa
 - Cleaned column names and fixed data types in MySQL
 - Created Primary Keys and Foreign Keys to connect all tables
 - Wrote SQL queries using JOIN, GROUP BY, CASE WHEN, and aggregate functions
-- Built an interactive Power BI dashboard with KPI cards, slicers, and DAX measures
+- Built an Power BI dashboard with KPI cards and DAX measures
 
 ## Key Analysis
 - Patient distribution by gender, age group, and city
